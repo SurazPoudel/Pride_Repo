@@ -1,8 +1,7 @@
-# Company Website (Client Project)
+# Pride Enterprise
 
-Static multi-page company website customised and deployed for a client, live at https://pride.info.np
+Professional software company website for [pride.info.np](https://pride.info.np) - custom software, web development, mobile apps, cloud and IT support from Banepa, Nepal.
 
-Built by customising an HTML Codex template (footer attribution retained per template licence) with client content, branding and pages: home, about, services, blog and contact.
+Static HTML/CSS/JS, hosted on GitHub Pages with custom domain via `CNAME`.
 
-## Author
-Suraj Poudel — https://surajpoudel.com.np
+Pages: Home, Services, Solutions, About, Insights (blog), Careers, Contact (WhatsApp quote form).
